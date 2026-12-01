@@ -1,0 +1,14 @@
+{
+  "name": "bot-figurinhas-som",
+  "version": "1.0.0",
+  "description": "Bot pessoal de figurinhas para WhatsApp",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "pino": "^9.0.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
